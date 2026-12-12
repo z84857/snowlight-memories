@@ -1,0 +1,362 @@
+{
+  "photos": [
+    {
+      "thumb": "generated/thumbs/01.webp",
+      "id": "my-01",
+      "file": "01.webp",
+      "name": "01",
+      "src": "generated/my-photos/01.webp",
+      "width": 1350,
+      "height": 1800,
+      "caption": {
+        "title": "",
+        "text": ""
+      }
+    },
+    {
+      "thumb": "generated/thumbs/02.webp",
+      "id": "my-02",
+      "file": "02.webp",
+      "name": "02",
+      "src": "generated/my-photos/02.webp",
+      "width": 1350,
+      "height": 1800,
+      "caption": {
+        "title": "",
+        "text": ""
+      }
+    },
+    {
+      "thumb": "generated/thumbs/03.webp",
+      "id": "my-03",
+      "file": "03.webp",
+      "name": "03",
+      "src": "generated/my-photos/03.webp",
+      "width": 1350,
+      "height": 1800,
+      "caption": {
+        "title": "",
+        "text": ""
+      }
+    },
+    {
+      "thumb": "generated/thumbs/04.webp",
+      "id": "my-04",
+      "file": "04.webp",
+      "name": "04",
+      "src": "generated/my-photos/04.webp",
+      "width": 1800,
+      "height": 1012,
+      "caption": {
+        "title": "",
+        "text": ""
+      }
+    },
+    {
+      "thumb": "generated/thumbs/05.webp",
+      "id": "my-05",
+      "file": "05.webp",
+      "name": "05",
+      "src": "generated/my-photos/05.webp",
+      "width": 1350,
+      "height": 1800,
+      "caption": {
+        "title": "",
+        "text": ""
+      }
+    },
+    {
+      "thumb": "generated/thumbs/06.webp",
+      "id": "my-06",
+      "file": "06.webp",
+      "name": "06",
+      "src": "generated/my-photos/06.webp",
+      "width": 1350,
+      "height": 1800,
+      "caption": {
+        "title": "",
+        "text": ""
+      }
+    },
+    {
+      "thumb": "generated/thumbs/07.webp",
+      "id": "my-07",
+      "file": "07.webp",
+      "name": "07",
+      "src": "generated/my-photos/07.webp",
+      "width": 1350,
+      "height": 1800,
+      "caption": {
+        "title": "",
+        "text": ""
+      }
+    },
+    {
+      "thumb": "generated/thumbs/08.webp",
+      "id": "my-08",
+      "file": "08.webp",
+      "name": "08",
+      "src": "generated/my-photos/08.webp",
+      "width": 1350,
+      "height": 1800,
+      "caption": {
+        "title": "",
+        "text": ""
+      }
+    },
+    {
+      "thumb": "generated/thumbs/09.webp",
+      "id": "my-09",
+      "file": "09.webp",
+      "name": "09",
+      "src": "generated/my-photos/09.webp",
+      "width": 1350,
+      "height": 1800,
+      "caption": {
+        "title": "",
+        "text": ""
+      }
+    },
+    {
+      "thumb": "generated/thumbs/10.webp",
+      "id": "my-10",
+      "file": "10.webp",
+      "name": "10",
+      "src": "generated/my-photos/10.webp",
+      "width": 1013,
+      "height": 1800,
+      "caption": {
+        "title": "",
+        "text": ""
+      }
+    },
+    {
+      "thumb": "generated/thumbs/11.webp",
+      "id": "my-11",
+      "file": "11.webp",
+      "name": "11",
+      "src": "generated/my-photos/11.webp",
+      "width": 646,
+      "height": 756,
+      "caption": {
+        "title": "",
+        "text": ""
+      }
+    },
+    {
+      "thumb": "generated/thumbs/12.webp",
+      "id": "my-12",
+      "file": "12.webp",
+      "name": "12",
+      "src": "generated/my-photos/12.webp",
+      "width": 770,
+      "height": 1565,
+      "caption": {
+        "title": "",
+        "text": ""
+      }
+    },
+    {
+      "thumb": "generated/thumbs/13.webp",
+      "id": "my-13",
+      "file": "13.webp",
+      "name": "13",
+      "src": "generated/my-photos/13.webp",
+      "width": 1800,
+      "height": 1200,
+      "caption": {
+        "title": "",
+        "text": ""
+      }
+    },
+    {
+      "thumb": "generated/thumbs/14.webp",
+      "id": "my-14",
+      "file": "14.webp",
+      "name": "14",
+      "src": "generated/my-photos/14.webp",
+      "width": 1350,
+      "height": 1800,
+      "caption": {
+        "title": "",
+        "text": ""
+      }
+    },
+    {
+      "thumb": "generated/thumbs/15.webp",
+      "id": "my-15",
+      "file": "15.webp",
+      "name": "15",
+      "src": "generated/my-photos/15.webp",
+      "width": 1800,
+      "height": 1202,
+      "caption": {
+        "title": "",
+        "text": ""
+      }
+    },
+    {
+      "thumb": "generated/thumbs/16.webp",
+      "id": "my-16",
+      "file": "16.webp",
+      "name": "16",
+      "src": "generated/my-photos/16.webp",
+      "width": 1800,
+      "height": 1202,
+      "caption": {
+        "title": "",
+        "text": ""
+      }
+    },
+    {
+      "thumb": "generated/thumbs/17.webp",
+      "id": "my-17",
+      "file": "17.webp",
+      "name": "17",
+      "src": "generated/my-photos/17.webp",
+      "width": 1800,
+      "height": 1202,
+      "caption": {
+        "title": "",
+        "text": ""
+      }
+    },
+    {
+      "thumb": "generated/thumbs/18.webp",
+      "id": "my-18",
+      "file": "18.webp",
+      "name": "18",
+      "src": "generated/my-photos/18.webp",
+      "width": 1012,
+      "height": 1800,
+      "caption": {
+        "title": "",
+        "text": ""
+      }
+    },
+    {
+      "thumb": "generated/thumbs/19.webp",
+      "id": "my-19",
+      "file": "19.webp",
+      "name": "19",
+      "src": "generated/my-photos/19.webp",
+      "width": 1800,
+      "height": 1350,
+      "caption": {
+        "title": "",
+        "text": ""
+      }
+    },
+    {
+      "thumb": "generated/thumbs/20.webp",
+      "id": "my-20",
+      "file": "20.webp",
+      "name": "20",
+      "src": "generated/my-photos/20.webp",
+      "width": 1179,
+      "height": 880,
+      "caption": {
+        "title": "",
+        "text": ""
+      }
+    },
+    {
+      "thumb": "generated/thumbs/21.webp",
+      "id": "my-21",
+      "file": "21.webp",
+      "name": "21",
+      "src": "generated/my-photos/21.webp",
+      "width": 1012,
+      "height": 1800,
+      "caption": {
+        "title": "",
+        "text": ""
+      }
+    },
+    {
+      "thumb": "generated/thumbs/22.webp",
+      "id": "my-22",
+      "file": "22.webp",
+      "name": "22",
+      "src": "generated/my-photos/22.webp",
+      "width": 1012,
+      "height": 1800,
+      "caption": {
+        "title": "",
+        "text": ""
+      }
+    },
+    {
+      "thumb": "generated/thumbs/23.webp",
+      "id": "my-23",
+      "file": "23.webp",
+      "name": "23",
+      "src": "generated/my-photos/23.webp",
+      "width": 1350,
+      "height": 1800,
+      "caption": {
+        "title": "",
+        "text": ""
+      }
+    },
+    {
+      "thumb": "generated/thumbs/24.webp",
+      "id": "my-24",
+      "file": "24.webp",
+      "name": "24",
+      "src": "generated/my-photos/24.webp",
+      "width": 1350,
+      "height": 1800,
+      "caption": {
+        "title": "",
+        "text": ""
+      }
+    },
+    {
+      "thumb": "generated/thumbs/25.webp",
+      "id": "my-25",
+      "file": "25.webp",
+      "name": "25",
+      "src": "generated/my-photos/25.webp",
+      "width": 1350,
+      "height": 1800,
+      "caption": {
+        "title": "",
+        "text": ""
+      }
+    },
+    {
+      "thumb": "generated/thumbs/26.webp",
+      "id": "my-26",
+      "file": "26.webp",
+      "name": "26",
+      "src": "generated/my-photos/26.webp",
+      "width": 1350,
+      "height": 1800,
+      "caption": {
+        "title": "",
+        "text": ""
+      }
+    },
+    {
+      "thumb": "generated/thumbs/27.webp",
+      "id": "my-27",
+      "file": "27.webp",
+      "name": "27",
+      "src": "generated/my-photos/27.webp",
+      "width": 1034,
+      "height": 1800,
+      "caption": {
+        "title": "",
+        "text": ""
+      }
+    }
+  ],
+  "music": [
+    {
+      "id": "music-lonely-christmas",
+      "title": "Lonely Christmas · Piano Cover by Hugo Wong",
+      "src": "my-music/lonely-christmas.mp3"
+    }
+  ]
+}
