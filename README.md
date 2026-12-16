@@ -1,4 +1,4 @@
-# Aurora Noël
+# Snowlight Memories
 
 
 A personal Christmas card you can walk around in: a 3D Christmas tree glowing under the northern lights, with your own photos hanging in gold frames around it and your own music driving the lights. Visitors can look, click and play; they cannot change anything. Everything they see is set by you in one file.

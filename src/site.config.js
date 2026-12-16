@@ -1,5 +1,5 @@
 // ─────────────────────────────────────────────────────────────────────────────
-//  Aurora Noël — owner settings
+//  Snowlight Memories — owner settings
 //
 //  This is the only file you need to edit. Visitors cannot change anything on
 //  the page; everything they see comes from here, public/my-photos and
